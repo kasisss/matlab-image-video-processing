@@ -1,0 +1,3 @@
+MSE: 0.015047
+PSNR: 18.2256 dB
+SSIM approximation: 0.9009

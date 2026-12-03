@@ -1,0 +1,1 @@
+Processed 3 sampled frames from /Users/kasis/Desktop/ICV/result/video2/video2_converted.mp4 using every 30th frame.
